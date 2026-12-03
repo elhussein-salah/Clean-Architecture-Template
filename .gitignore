@@ -398,3 +398,6 @@ FodyWeavers.xsd
 *.sln.iml
 
 .containers/
+
+# Local skills guide
+SKILLS_GUIDE.md
